@@ -1,0 +1,156 @@
+[
+  {
+    "id": "sushi-1",
+    "name": "Sake Nigiri",
+    "category": "sushi",
+    "description": "Premium fresh Norwegian salmon over seasoned sushi rice with a touch of wasabi.",
+    "price": 120,
+    "oldPrice": 150,
+    "rating": 5,
+    "badge": "New",
+    "image": "https://images.unsplash.com/photo-1611143669185-af224c5e3252?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "sushi-2",
+    "name": "Maguro Nigiri",
+    "category": "sushi",
+    "description": "Succulent slices of fresh bluefin tuna laid over hand-formed sushi rice.",
+    "price": 140,
+    "oldPrice": null,
+    "rating": 4,
+    "badge": null,
+    "image": "https://images.unsplash.com/photo-1607301406290-4499e1217de2?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "sushi-3",
+    "name": "Ebi Nigiri",
+    "category": "sushi",
+    "description": "Sweet boiled tiger shrimp over hand-pressed premium Japanese rice.",
+    "price": 110,
+    "oldPrice": null,
+    "rating": 5,
+    "badge": null,
+    "image": "https://images.unsplash.com/photo-1534482421-64566f976cfa?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "roll-1",
+    "name": "Philadelphia Classic",
+    "category": "rolls",
+    "description": "Fresh salmon, rich cream cheese, cucumber, rolled in premium seasoned nori and sushi rice.",
+    "price": 280,
+    "oldPrice": 320,
+    "rating": 5,
+    "badge": "Bestseller",
+    "image": "https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "roll-2",
+    "name": "California Gold",
+    "category": "rolls",
+    "description": "Snow crab, avocado, fresh cucumber, coated in golden flying fish roe (tobiko).",
+    "price": 260,
+    "oldPrice": null,
+    "rating": 4,
+    "badge": null,
+    "image": "https://images.unsplash.com/photo-1583623025817-d180a2221d0a?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "roll-3",
+    "name": "Black Dragon Roll",
+    "category": "rolls",
+    "description": "Cream cheese, cucumber, wrapped in smoked eel, topped with unagi sauce and sesame seeds.",
+    "price": 340,
+    "oldPrice": 390,
+    "rating": 5,
+    "badge": "Bestseller",
+    "image": "https://images.unsplash.com/photo-1617196034796-73dfa7b1fd56?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "hot-1",
+    "name": "Tempura Salmon Hot",
+    "category": "hot-rolls",
+    "description": "Deep-fried tempura roll with salmon, cream cheese, green onion, and sweet unagi sauce.",
+    "price": 290,
+    "oldPrice": null,
+    "rating": 5,
+    "badge": "New",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245754?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "hot-2",
+    "name": "Baked Spicy Shrimp",
+    "category": "hot-rolls",
+    "description": "Warm roll filled with avocado and cucumber, topped with a baked spicy chopped tiger shrimp mix.",
+    "price": 310,
+    "oldPrice": 360,
+    "rating": 5,
+    "badge": "Bestseller",
+    "image": "https://images.unsplash.com/photo-1611143669185-af224c5e3252?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "set-1",
+    "name": "Imperial Wave Set",
+    "category": "sets",
+    "description": "A premium assortment: Philadelphia (8pcs), Black Dragon (8pcs), Salmon Nigiri (4pcs), Tuna Nigiri (4pcs).",
+    "price": 890,
+    "oldPrice": 1050,
+    "rating": 5,
+    "badge": "Bestseller",
+    "image": "https://images.unsplash.com/photo-1553621042-f6e147245754?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "set-2",
+    "name": "Sakura Party Set",
+    "category": "sets",
+    "description": "The ultimate party box: California (8pcs), Philadelphia (8pcs), Tempura Salmon (8pcs), Spicy Ebi (8pcs).",
+    "price": 990,
+    "oldPrice": null,
+    "rating": 5,
+    "badge": null,
+    "image": "https://images.unsplash.com/photo-1617196034796-73dfa7b1fd56?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "drink-1",
+    "name": "Organic Matcha Latte",
+    "category": "drinks",
+    "description": "Traditional whisked ceremonial Uji matcha with steamed almond milk.",
+    "price": 85,
+    "oldPrice": null,
+    "rating": 4,
+    "badge": null,
+    "image": "https://images.unsplash.com/photo-1536256263959-770b48d82b0a?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "drink-2",
+    "name": "Yuzu Mint Lemonade",
+    "category": "drinks",
+    "description": "Refreshing carbonated water with real yuzu juice, crushed mint leaves, and light cane syrup.",
+    "price": 75,
+    "oldPrice": 95,
+    "rating": 5,
+    "badge": "Bestseller",
+    "image": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "dessert-1",
+    "name": "Mochi Strawberry & Rose",
+    "category": "desserts",
+    "description": "Two delicate, sweet glutinous rice cakes filled with premium strawberry rose ice cream.",
+    "price": 120,
+    "oldPrice": null,
+    "rating": 5,
+    "badge": "New",
+    "image": "https://images.unsplash.com/photo-1506084868230-bb9d95c24759?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": "dessert-2",
+    "name": "Matcha Tiramisu",
+    "category": "desserts",
+    "description": "Layers of delicate ladyfingers soaked in ceremonial green tea, light mascarpone cream.",
+    "price": 150,
+    "oldPrice": 180,
+    "rating": 5,
+    "badge": "Bestseller",
+    "image": "https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?auto=format&fit=crop&w=600&q=80"
+  }
+]
